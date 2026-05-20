@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>TIME MACHINE</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- شاشة التحميل -->
+
+  <div class="loader" id="loader">
+
+    <div class="portal"></div>
+
+    <h2>جارِ فتح بوابة الزمن...</h2>
+
+  </div>
+
+  <!-- النجوم -->
+
+  <div class="stars"></div>
+
+  <!-- المحتوى -->
+
+  <div class="container">
+
+    <h1 class="glitch" data-text="TIME MACHINE">
+      TIME MACHINE
+    </h1>
+
+    <p class="desc">
+      اختر الزمن الذي تريد السفر إليه
+    </p>
+
+    <div class="buttons">
+
+      <button onclick="changeTime('past')">
+        🏺 الماضي
+      </button>
+
+      <button onclick="changeTime('present')">
+        🌍 الحاضر
+      </button>
+
+      <button onclick="changeTime('future')">
+        🚀 المستقبل
+      </button>
+
+    </div>
+
+    <div class="card" id="card"
+    
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
